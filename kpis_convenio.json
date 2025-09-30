@@ -1,0 +1,17 @@
+[
+  {
+    "convenio_id":"COBATAB",
+    "clientes":500.0,
+    "activos":464.0,
+    "cerrados":36.0,
+    "desafiliados":36.0,
+    "desafiliacion_pct":0.072,
+    "retenciones_real_pct_cartera":0.8122786557,
+    "acreditados_ratio_recibido_lt_30":14.0,
+    "acreditados_ratio_recibido_lt_60":115.0,
+    "acreditados_ratio_recibido_lt_80":225.0,
+    "ticket_promedio_capital":150198.722,
+    "cuota_promedio":4869.774,
+    "plazo_promedio":32.676
+  }
+]
